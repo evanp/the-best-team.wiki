@@ -7,7 +7,7 @@ Parameters:
 - OPS (High)
 - Speed Score (Spd) (High)
 - Run Differential (R-diff) (High)
-
+- Base Running (BsR)
 
 TEAM PARAMETERS
 
