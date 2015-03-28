@@ -1,0 +1,29 @@
+Team
+- Angels
+- Astros
+- Athletics
+- Blue Jays
+- Braves
+- Brewers
+- Cardinals
+- Cubs
+- Dodgers
+- Expos
+- Giants
+- Indians
+- Mariners
+- Marlins
+- Mets
+- Orioles
+- Padres
+- Phillies
+- Pirates
+- Rangers
+- Red Sox
+- Reds
+- Rockies
+- Royals
+- Tigers
+- Twins
+- White Sox
+- Yankees
