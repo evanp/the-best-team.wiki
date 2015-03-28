@@ -1,5 +1,14 @@
 Parameters:
 
+- Strikeouts to Walks Percentage(K-BB%) (High)
+- WHIP (Low)
+- ERA (Low)
+- RA9-WAR (High)
+- OPS (High)
+- Spd (High)
+- (R-diff) (High)
+
+
 TEAM PARAMETERS
 
 1. Win/loss percentage***
