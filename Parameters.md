@@ -2,21 +2,30 @@ Parameters:
 
 TEAM PARAMETERS
 
-1. Win/loss percentage
+1. Win/loss percentage***
 2. Runs differential
-3. Runs per game
-4. Runs allowed per game
+3. Runs per game***
+4. Runs allowed per game***
+5. Total Runs Allowed
 
 INDIVIDUAL PARAMETERS
 
 1. Batting Average
 2. Slugging Percentage
 3. On-base Percentage
-4. Errors
-5. Strikeouts thrown
-6. Saves
-7. Walks allowed
-8. Team ERA
+4. OPS (On Base Perc + Slug Perc)***
+5. Errors
+6. Balls in Play***
+Fielding Percentage
+Extra Base Hits
+6. Strikeouts thrown
+7. Saves
+8. Walks allowed
+9. Team ERA
+10. Hits
+11. Home runs
+12. Stolen Bases
+13. Stolen Base Percentage***
 
 AWARDS
 
