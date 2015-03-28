@@ -5,8 +5,8 @@ Parameters:
 - ERA (Low)
 - RA9-WAR (High)
 - OPS (High)
-- Spd (High)
-- (R-diff) (High)
+- Speed Score (Spd) (High)
+- Run Differential (R-diff) (High)
 
 
 TEAM PARAMETERS
